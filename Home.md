@@ -9,12 +9,12 @@ The key steps of this analysis are broken down into various tasks, and this wiki
 #### 2. **Table of Contents** (Navigation)
 ---
 
-- [[Task 1: Data Preparation and Combining Datasets]
-- [[Task 2: Working with Dates]
-- [[Task 3: Reporting at Company Level]
-- [[Task 4: Reporting and Visualization]
-- [[Task 5: Dashboard Creation]
-- [[Data Files]
+- Task 1: Data Preparation and Combining Datasets
+- Task 2: Working with Dates
+- Task 3: Reporting at Company Level
+- Task 4: Reporting and Visualization
+- Task 5: Dashboard Creation
+- Data Files
 - [[Tools and Techniques Used]
 - [[Inferences and Key Takeaways]
 
