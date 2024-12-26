@@ -168,4 +168,6 @@ After completing the analysis, you may draw conclusions such as:
 - **Actionable Insights**: Provide actionable insights for customer support teams, such as areas where improvement is needed or where urgent complaints should be prioritized.
 
 <img width="701" alt="Dashboard" src="https://github.com/user-attachments/assets/e694c07f-17b4-472f-a89a-935901b47f54" />
+<img width="701" alt="Dashboard2" src="https://github.com/user-attachments/assets/d862d17d-cdb0-41e5-90aa-ade68c0a7745" />
+<img width="701" alt="Dashboard3" src="https://github.com/user-attachments/assets/9b6b1a7d-24d8-44c4-939d-783e78ba23a1" />
 
