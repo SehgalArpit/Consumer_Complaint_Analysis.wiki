@@ -15,8 +15,8 @@ The key steps of this analysis are broken down into various tasks, and this wiki
 - Task 4: Reporting and Visualization
 - Task 5: Dashboard Creation
 - Data Files
-- [[Tools and Techniques Used]
-- [[Inferences and Key Takeaways]
+- Tools and Techniques Used
+- Inferences and Key Takeaways
 
 ---
 
